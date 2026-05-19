@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: navajowhite;
+}
+h1 {
+    color: #007bff;
+    text-align: center;
+    margin-top: 50px;
+    font-family: 'Times New Roman', serif;
+    font-weight: bold;
+}
+h1:hover {
+    color: #0056b3;
+}   
+.but{
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: white;
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
